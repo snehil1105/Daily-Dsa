@@ -4,6 +4,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0015-3sum](https://github.com/snehil1105/Daily-Dsa/tree/master/0015-3sum) |
 | [0054-spiral-matrix](https://github.com/snehil1105/Daily-Dsa/tree/master/0054-spiral-matrix) |
 | [0118-pascals-triangle](https://github.com/snehil1105/Daily-Dsa/tree/master/0118-pascals-triangle) |
 | [1299-replace-elements-with-greatest-element-on-right-side](https://github.com/snehil1105/Daily-Dsa/tree/master/1299-replace-elements-with-greatest-element-on-right-side) |
@@ -11,6 +12,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Two Pointers
 |  |
 | ------- |
+| [0015-3sum](https://github.com/snehil1105/Daily-Dsa/tree/master/0015-3sum) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/snehil1105/Daily-Dsa/tree/master/2149-rearrange-array-elements-by-sign) |
 ## Simulation
 |  |
@@ -25,4 +27,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0118-pascals-triangle](https://github.com/snehil1105/Daily-Dsa/tree/master/0118-pascals-triangle) |
+## Sorting
+|  |
+| ------- |
+| [0015-3sum](https://github.com/snehil1105/Daily-Dsa/tree/master/0015-3sum) |
 <!---LeetCode Topics End-->
