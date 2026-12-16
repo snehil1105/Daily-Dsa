@@ -1,7 +1,7 @@
 class Solution {
 public:
     vector<vector<int>> threeSum(vector<int>& nums) {
-        set<vector<int>> st;
+        vector<vector<int>> ans;
         sort(nums.begin(), nums.end());
 
         int n=nums.size();
@@ -10,19 +10,29 @@ public:
             int l=i+1;
             int r=n-1;
 
+            if(i>0 && nums[i]==nums[i-1])
+                continue;
+
             while(l<r){
                 int sum= nums[i]+nums[l]+nums[r];
+
 
                 if(sum<0){
                     l++;
                 }else if(sum>0){
                     r--;
                 }else{
-                    st.insert({nums[i], nums[l], nums[r]});
-                    l++;r--;
+                        ans.push_back({nums[i], nums[l], nums[r]});
+                    l++;
+                    r--;
+
+                    while(l<r && nums[l]==nums[l-1])
+                        l++;
+                    while(l<r && nums[r]==nums[r+1])
+                        r--;
                 }
             }
         }
-        return vector<vector<int>>(st.begin(),st.end());
+        return ans;
     }
 };
