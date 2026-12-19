@@ -12,6 +12,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0169-majority-element](https://github.com/snehil1105/Daily-Dsa/tree/master/0169-majority-element) |
 | [1299-replace-elements-with-greatest-element-on-right-side](https://github.com/snehil1105/Daily-Dsa/tree/master/1299-replace-elements-with-greatest-element-on-right-side) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/snehil1105/Daily-Dsa/tree/master/2149-rearrange-array-elements-by-sign) |
+| [3193-count-the-number-of-inversions](https://github.com/snehil1105/Daily-Dsa/tree/master/3193-count-the-number-of-inversions) |
 ## Two Pointers
 |  |
 | ------- |
@@ -32,6 +33,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0053-maximum-subarray](https://github.com/snehil1105/Daily-Dsa/tree/master/0053-maximum-subarray) |
 | [0118-pascals-triangle](https://github.com/snehil1105/Daily-Dsa/tree/master/0118-pascals-triangle) |
+| [3193-count-the-number-of-inversions](https://github.com/snehil1105/Daily-Dsa/tree/master/3193-count-the-number-of-inversions) |
 ## Sorting
 |  |
 | ------- |
