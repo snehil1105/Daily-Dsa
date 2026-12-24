@@ -10,6 +10,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0088-merge-sorted-array](https://github.com/snehil1105/Daily-Dsa/tree/master/0088-merge-sorted-array) |
 | [0118-pascals-triangle](https://github.com/snehil1105/Daily-Dsa/tree/master/0118-pascals-triangle) |
 | [0169-majority-element](https://github.com/snehil1105/Daily-Dsa/tree/master/0169-majority-element) |
+| [0525-contiguous-array](https://github.com/snehil1105/Daily-Dsa/tree/master/0525-contiguous-array) |
 | [1299-replace-elements-with-greatest-element-on-right-side](https://github.com/snehil1105/Daily-Dsa/tree/master/1299-replace-elements-with-greatest-element-on-right-side) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/snehil1105/Daily-Dsa/tree/master/2149-rearrange-array-elements-by-sign) |
 | [3193-count-the-number-of-inversions](https://github.com/snehil1105/Daily-Dsa/tree/master/3193-count-the-number-of-inversions) |
@@ -45,6 +46,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/snehil1105/Daily-Dsa/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0169-majority-element](https://github.com/snehil1105/Daily-Dsa/tree/master/0169-majority-element) |
+| [0525-contiguous-array](https://github.com/snehil1105/Daily-Dsa/tree/master/0525-contiguous-array) |
 ## String
 |  |
 | ------- |
@@ -66,4 +68,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/snehil1105/Daily-Dsa/tree/master/0169-majority-element) |
+## Prefix Sum
+|  |
+| ------- |
+| [0525-contiguous-array](https://github.com/snehil1105/Daily-Dsa/tree/master/0525-contiguous-array) |
 <!---LeetCode Topics End-->
