@@ -2,9 +2,8 @@ class Solution {
 public:
     int findMaxLength(vector<int>& nums) {
         unordered_map<int, int> hash;
-
-        int sum=0;
         int maxi=0;
+        int sum=0;
 
         hash[0]=-1;
 
@@ -15,7 +14,7 @@ public:
                 sum--;
             }
 
-            if(hash.find(sum) !=hash.end()){
+            if(hash.find(sum)!=hash.end()){
                 maxi= max(maxi, i-hash[sum]);
             }else{
                 hash[sum]=i;
