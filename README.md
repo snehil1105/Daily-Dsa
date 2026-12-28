@@ -12,6 +12,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0169-majority-element](https://github.com/snehil1105/Daily-Dsa/tree/master/0169-majority-element) |
 | [0525-contiguous-array](https://github.com/snehil1105/Daily-Dsa/tree/master/0525-contiguous-array) |
 | [1299-replace-elements-with-greatest-element-on-right-side](https://github.com/snehil1105/Daily-Dsa/tree/master/1299-replace-elements-with-greatest-element-on-right-side) |
+| [1539-kth-missing-positive-number](https://github.com/snehil1105/Daily-Dsa/tree/master/1539-kth-missing-positive-number) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/snehil1105/Daily-Dsa/tree/master/2149-rearrange-array-elements-by-sign) |
 | [3193-count-the-number-of-inversions](https://github.com/snehil1105/Daily-Dsa/tree/master/3193-count-the-number-of-inversions) |
 ## Two Pointers
@@ -72,4 +73,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0525-contiguous-array](https://github.com/snehil1105/Daily-Dsa/tree/master/0525-contiguous-array) |
+## Binary Search
+|  |
+| ------- |
+| [1539-kth-missing-positive-number](https://github.com/snehil1105/Daily-Dsa/tree/master/1539-kth-missing-positive-number) |
 <!---LeetCode Topics End-->
