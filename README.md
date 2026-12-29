@@ -12,6 +12,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0169-majority-element](https://github.com/snehil1105/Daily-Dsa/tree/master/0169-majority-element) |
 | [0525-contiguous-array](https://github.com/snehil1105/Daily-Dsa/tree/master/0525-contiguous-array) |
 | [0875-koko-eating-bananas](https://github.com/snehil1105/Daily-Dsa/tree/master/0875-koko-eating-bananas) |
+| [1011-capacity-to-ship-packages-within-d-days](https://github.com/snehil1105/Daily-Dsa/tree/master/1011-capacity-to-ship-packages-within-d-days) |
 | [1283-find-the-smallest-divisor-given-a-threshold](https://github.com/snehil1105/Daily-Dsa/tree/master/1283-find-the-smallest-divisor-given-a-threshold) |
 | [1299-replace-elements-with-greatest-element-on-right-side](https://github.com/snehil1105/Daily-Dsa/tree/master/1299-replace-elements-with-greatest-element-on-right-side) |
 | [1539-kth-missing-positive-number](https://github.com/snehil1105/Daily-Dsa/tree/master/1539-kth-missing-positive-number) |
@@ -80,6 +81,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0069-sqrtx](https://github.com/snehil1105/Daily-Dsa/tree/master/0069-sqrtx) |
 | [0875-koko-eating-bananas](https://github.com/snehil1105/Daily-Dsa/tree/master/0875-koko-eating-bananas) |
+| [1011-capacity-to-ship-packages-within-d-days](https://github.com/snehil1105/Daily-Dsa/tree/master/1011-capacity-to-ship-packages-within-d-days) |
 | [1283-find-the-smallest-divisor-given-a-threshold](https://github.com/snehil1105/Daily-Dsa/tree/master/1283-find-the-smallest-divisor-given-a-threshold) |
 | [1539-kth-missing-positive-number](https://github.com/snehil1105/Daily-Dsa/tree/master/1539-kth-missing-positive-number) |
 ## Math
