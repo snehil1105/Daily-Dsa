@@ -77,6 +77,15 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Binary Search
 |  |
 | ------- |
+| [0069-sqrtx](https://github.com/snehil1105/Daily-Dsa/tree/master/0069-sqrtx) |
 | [0875-koko-eating-bananas](https://github.com/snehil1105/Daily-Dsa/tree/master/0875-koko-eating-bananas) |
 | [1539-kth-missing-positive-number](https://github.com/snehil1105/Daily-Dsa/tree/master/1539-kth-missing-positive-number) |
+## Math
+|  |
+| ------- |
+| [0069-sqrtx](https://github.com/snehil1105/Daily-Dsa/tree/master/0069-sqrtx) |
+## Newton's Method
+|  |
+| ------- |
+| [0069-sqrtx](https://github.com/snehil1105/Daily-Dsa/tree/master/0069-sqrtx) |
 <!---LeetCode Topics End-->
