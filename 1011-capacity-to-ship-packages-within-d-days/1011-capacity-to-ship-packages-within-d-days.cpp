@@ -6,12 +6,12 @@ public:
 
         for(int i=0;i<weights.size();i++){
             if(total+weights[i]>capacity){
-                count++;
                 total=weights[i];
+                count++;
             }else{
-                total+= weights[i];
+                total+=weights[i];
             }
-            if(count > days){
+            if(count>days){
                 return false;
             }
         }
